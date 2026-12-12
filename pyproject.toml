@@ -1,8 +1,9 @@
 [project]
 name = "h265-encoder"
 version = "0.1.0"
-description = "Add your description here"
+description = "Python app that handles the ffmpeg flags when converting a video to H.265 codec"
 readme = "README.md"
+license = "MIT"
 authors = [
     { name = "m-schmutz", email = "infra.dirt@protonmail.com" }
 ]
